@@ -2,3 +2,6 @@ Price list
 nasi lemak: RM4.50
 sandwich tuna: RM5.00
 mee goreng: RM4.00
+
+Promotion:
+Lunch Set: nasi lemak + Iced Lemon Tea = RM6.50
