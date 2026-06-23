@@ -3,3 +3,8 @@ main maenu:
 -nasi lemak
 -sandwich tuna
 mee goreng
+
+Drinks menu:
+- Iced Lemon Tea
+- Kopi O
+- Milo Ais
