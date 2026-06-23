@@ -1,2 +1,6 @@
 Staff note
+<<<<<<< HEAD
 Please print the updated menu signage before Friday
+=======
+Please update the online menu before Friday
+>>>>>>> conflict-online
