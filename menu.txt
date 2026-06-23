@@ -1,0 +1,5 @@
+CafeByte menu
+main maenu:
+-nasi lemak
+-sandwich tuna
+mee goreng

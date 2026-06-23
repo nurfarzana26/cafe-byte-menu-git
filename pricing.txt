@@ -1,0 +1,4 @@
+Price list
+nasi lemak: RM4.50
+sandwich tuna: RM5.00
+mee goreng: RM4.00
