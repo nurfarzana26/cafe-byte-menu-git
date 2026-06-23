@@ -8,3 +8,7 @@ Drinks menu:
 - Iced Lemon Tea
 - Kopi O
 - Milo Ais
+
+Dessert menu:
+- Brownies
+- Cheese Tart
